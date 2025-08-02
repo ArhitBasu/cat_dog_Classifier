@@ -1,0 +1,4 @@
+
+flask==2.3.3
+modal==1.4.1
+tensorflow==2.15.0

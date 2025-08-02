@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+modal-env/
+*.keras
+.env
+.DS_Store
+*.log
